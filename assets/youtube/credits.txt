@@ -1,0 +1,13 @@
+Widget Glass reuses the local media from Widget Lab, an independent UI study.
+The sample video titles, creators, and engagement figures are fictional.
+
+Kyoto photograph, animated as a short preview:
+https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e
+Architecture photograph:
+https://images.unsplash.com/photo-1511818966892-d7d671e672a2
+Ocean photograph:
+https://images.unsplash.com/photo-1518837695005-2083093ee35b
+Workspace photograph:
+https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85
+Flower video and poster (MDN CC0 sample):
+https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4
