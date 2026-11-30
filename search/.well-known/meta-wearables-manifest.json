@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "Search",
+  "description": "Follow a little curiosity.",
+  "appearance": {
+    "theme_color": "#FF0033",
+    "icon": {
+      "src": "../icon.svg",
+      "type": "monochrome"
+    }
+  }
+}

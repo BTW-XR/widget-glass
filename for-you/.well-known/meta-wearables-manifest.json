@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "For you",
+  "description": "Your next good watch.",
+  "appearance": {
+    "theme_color": "#FF0033",
+    "icon": {
+      "src": "../icon.svg",
+      "type": "monochrome"
+    }
+  }
+}

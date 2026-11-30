@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "name": "Widget Glass",
-  "description": "Search, play and save short films.",
+  "name": "YouTube widgets",
+  "description": "Open one of six standalone YouTube widgets.",
   "appearance": {
     "theme_color": "#FC364F",
     "icon": { "src": "../play.svg", "type": "monochrome" }

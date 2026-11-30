@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "Now playing",
+  "description": "A moment, uninterrupted.",
+  "appearance": {
+    "theme_color": "#FF0033",
+    "icon": {
+      "src": "../icon.svg",
+      "type": "monochrome"
+    }
+  }
+}

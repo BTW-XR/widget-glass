@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "Shorts",
+  "description": "A little inspiration goes a long way.",
+  "appearance": {
+    "theme_color": "#FF0033",
+    "icon": {
+      "src": "../icon.svg",
+      "type": "monochrome"
+    }
+  }
+}

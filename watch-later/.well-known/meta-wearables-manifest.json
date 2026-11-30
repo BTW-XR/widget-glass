@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "Watch later",
+  "description": "Good things are worth saving.",
+  "appearance": {
+    "theme_color": "#FF0033",
+    "icon": {
+      "src": "../icon.svg",
+      "type": "monochrome"
+    }
+  }
+}
